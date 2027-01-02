@@ -7,6 +7,19 @@
 
 ---
 
+## 客户端专题配置指南
+
+| 专题指南 | 适用场景 | 文档链接 |
+| --- | --- | --- |
+| **Claude Code 国内配置** | Anthropic `/v1/messages`、0 注入签名校验、`ANTHROPIC_BASE_URL` 避坑 | [`guides/claude-code.md`](guides/claude-code.md) |
+| **Codex CLI 国内配置** | OpenAI `/v1/responses`、`config.toml`、`wire_api` 与流式自检 | [`guides/codex-cli.md`](guides/codex-cli.md) |
+| **AI 生图与生视频 API** | GPT-Image / Nano-Banana（OpenAI & Gemini 原生）/ Seedream / Seedance / Wan / H3 | [`guides/image-video-api.md`](guides/image-video-api.md) |
+| **桌面客户端 & Gemini 原生** | Cherry Studio / Cursor / Cline / Roo Code / Dify / SillyTavern & `/v1beta` | [`guides/clients-and-gemini.md`](guides/clients-and-gemini.md) |
+
+> AI 检索索引：[llms.txt](https://prinput.top/llms.txt) · [llms-full.txt](https://prinput.top/llms-full.txt)
+
+---
+
 ## 1. Codex CLI 配置示例
 
 编辑 `~/.codex/config.toml`：
