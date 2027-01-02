@@ -2,8 +2,8 @@
 
 **官网**：[https://prinput.top](https://prinput.top) · **API Base URL**：`https://api.prinput.top` · **公开模型广场**：[https://prinput.top/model-plaza](https://prinput.top/model-plaza) · **在线文档**：[https://prinput.top/docs](https://prinput.top/docs)
 
-> 高可用多节点容灾 AI API 聚合网关 · `1 元起充` · `1 元 = 1 额度` · `0 手续费` · 视觉生图/生视频失败零扣费。  
-> 第三方实测档案：[AIAPIPK](https://www.aiapipk.com/site/prinput.top/)（`gpt-6.3-astra` 社区自测 `6/6` 通过）。
+> 高可用多节点容灾 AI API 聚合网关 · `1 元起充` · `1 元 = 1 额度` · `0 手续费` · 视觉生图/生视频失败零扣费。
+> 第三方实测档案：[AIAPIPK](https://www.aiapipk.com/site/prinput.top/)（`✅ 网友实测通过 6/6（100% 通过 9/9）`）· [MQ v0.2.0 协议验证（`basic_passed`）](https://github.com/cfrs2005/awesome-claude-code-relay/pull/57)。
 
 ---
 
@@ -124,6 +124,15 @@ curl "https://api.prinput.top/v1/videos/<url_encoded_request_id>" \
 ```
 
 ---
+
+## 公开收录与核验
+
+- **[AIAPIPK](https://www.aiapipk.com/site/prinput.top/)**：**`✅ 网友实测通过 6/6（100% 通过 9/9）`**，`16/16` 分组自动观测
+- **[HowToken](https://howtok.net/station/prinput-top)**：已免费收录上线
+- **[lowb.cc](https://lowb.cc/relays/01MB49QSRDB5C19TDVANZEB276)**：已上线（自动同步 `146` 模型，`521ms`）
+- **[RelayMap](https://relaymap.cc/listing/prinput)**：已上线（`Domestic AI Relays`）
+- **[silankfakentend/awesome-ai-relay](https://github.com/silankfakentend/awesome-ai-relay)**：已正式合并收录
+- **[MQ v0.2.0 验证报告](https://github.com/cfrs2005/awesome-claude-code-relay/pull/57)**：Claude-0注入企业专线（`#55`）`basic_passed`（`222.5 TPS`，签名长 `1204`）
 
 ## 联系与交流
 - **QQ 交流群**：`205137245`
